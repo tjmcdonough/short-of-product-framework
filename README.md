@@ -24,7 +24,7 @@ It works on any product, in any industry.
 | 7 | Money | Will the payer pay more than it costs to deliver? |
 | 8 | Test | Which assumption, if wrong, kills this, and what is the smallest way to find out? |
 
-The full framework is in [docs/framework.md](docs/framework.md). A swipeable version is in [docs](docs) as a light and a dark PDF.
+The full framework is in [docs/framework.md](docs/framework.md). A swipeable version is in [docs/short-of-product-framework.pdf](docs/short-of-product-framework.pdf), with light and dark alternatives alongside it.
 
 ## Use it with AI
 
