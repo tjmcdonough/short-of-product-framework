@@ -50,16 +50,22 @@ See [examples/shift-swap.md](examples/shift-swap.md) for a full run on a made-up
 
 Code execution and file creation must be turned on in your Claude settings for skills to run.
 
+### Install with the skills command line tool
+
+```bash
+npx skills add tjmcdonough/short-of-product-framework
+```
+
 ### Install in Claude Code
 
 ```bash
 git clone https://github.com/tjmcdonough/short-of-product-framework.git
-cp -r short-of-product-framework/short-of-product-framework ~/.claude/skills/
+cp -r short-of-product-framework/skills/short-of-product-framework ~/.claude/skills/
 ```
 
 ### Use it anywhere else
 
-The skill is plain Markdown. Paste the contents of [SKILL.md](short-of-product-framework/SKILL.md) into any AI assistant as instructions, then give it your product idea.
+The skill is plain Markdown. Paste the contents of [SKILL.md](skills/short-of-product-framework/SKILL.md) into any AI assistant as instructions, then give it your product idea.
 
 ### Try it
 
