@@ -44,7 +44,7 @@ See [examples/shift-swap.md](examples/shift-swap.md) for a full run on a made-up
 
 ### Install in Claude
 
-1. Download [short-of-product-framework.zip](https://github.com/tjmcdonough/short-of-product-framework/releases/latest/download/short-of-product-framework.zip) from the latest release.
+1. Download [short-of-product-framework.zip](https://github.com/tjmcdonough/short-of-product-framework/raw/main/short-of-product-framework.zip).
 2. In Claude, open **Customize**, then **Skills**.
 3. Click **+**, then **Create skill**, then **Upload a skill**, and choose the ZIP file.
 
